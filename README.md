@@ -51,7 +51,7 @@ Read more on my blog: [opsatscale.com](https://opsatscale.com)
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Years_on_GitHub-13-1F6FEB?style=for-the-badge" alt="Years on GitHub: 13" />
+  <img src="https://img.shields.io/badge/Years_on_GitHub-14-1F6FEB?style=for-the-badge" alt="Years on GitHub: 14" />
   <img src="https://img.shields.io/badge/Public_Repos-26-238636?style=for-the-badge" alt="Public Repos: 26" />
   <img src="https://img.shields.io/badge/Stars_Earned-50-9A6700?style=for-the-badge" alt="Stars Earned: 50" />
   <img src="https://img.shields.io/badge/Authored_PRs_Merged-56-0969DA?style=for-the-badge" alt="Authored PRs Merged: 56" />
@@ -73,7 +73,7 @@ Read more on my blog: [opsatscale.com](https://opsatscale.com)
     <td valign="top" width="50%">
       <strong>Live profile snapshot</strong>
       <ul>
-  <li><strong>13 years</strong> on GitHub with <strong>26</strong> public repositories</li>
+  <li><strong>14 years</strong> on GitHub with <strong>26</strong> public repositories</li>
   <li><strong>50</strong> stars earned across public work</li>
   <li><strong>106</strong> estimated lifetime commits across <strong>8</strong> sampled owned repos</li>
   <li>Primary language footprint led by <strong>Python</strong> by repo count and <strong>Python</strong> by code volume</li>
