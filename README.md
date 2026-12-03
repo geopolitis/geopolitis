@@ -31,14 +31,14 @@ My background spans:
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=0969DA&width=900&lines=I+build+resilient+platforms.;I+improve+delivery+systems.;I+strengthen+security.;I+apply+AI+in+practical+engineering+environments." alt="I build resilient platforms. I improve delivery systems. I strengthen security. I apply AI in practical engineering environments." />
 </p>
 
-## Research papers
+## Manuscripts
 
 Preprints co-authored with Evangelos Pappas.
 
-- 24 November 2026 · [Separating Measurement Failures from Defence Failures in Split Language-Model Privacy](https://www.alphaxiv.org/abs/2611.31752)
-- 15 October 2026 · [LLM-Attack Suite: A Unified Red-Team Framework for Privacy Evaluation of Split and Distributed LLM Systems](https://www.alphaxiv.org/abs/2610.22722)
-- 2 October 2026 · [What Gradients Add to Text Leakage in Split Language Models, Counted per Token and per Document](https://www.alphaxiv.org/abs/2610.04128)
-- 3 September 2026 · [Privacy Failure in Split-LLM Training, The Returned Gradient Nullifies the Decoys](https://www.alphaxiv.org/abs/2609.04382)
+- [Separating Measurement Failures from Defence Failures in Split Language-Model Privacy](https://www.alphaxiv.org/abs/2611.31752)
+- [LLM-Attack Suite: A Unified Red-Team Framework for Privacy Evaluation of Split and Distributed LLM Systems](https://www.alphaxiv.org/abs/2610.22722)
+- [What Gradients Add to Text Leakage in Split Language Models, Counted per Token and per Document](https://www.alphaxiv.org/abs/2610.04128)
+- [Privacy Failure in Split-LLM Training, The Returned Gradient Nullifies the Decoys](https://www.alphaxiv.org/abs/2609.04382)
 
 ## Thought leadership
 
