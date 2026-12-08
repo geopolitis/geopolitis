@@ -63,8 +63,8 @@ Read more on my blog: [opsatscale.com](https://opsatscale.com)
 <p align="center">
   <img src="https://img.shields.io/badge/Years_on_GitHub-14-1F6FEB?style=for-the-badge" alt="Years on GitHub: 14" />
   <img src="https://img.shields.io/badge/Public_Repos-27-238636?style=for-the-badge" alt="Public Repos: 27" />
-  <img src="https://img.shields.io/badge/Stars_Earned-79-9A6700?style=for-the-badge" alt="Stars Earned: 79" />
-  <img src="https://img.shields.io/badge/Authored_PRs_Merged-59-0969DA?style=for-the-badge" alt="Authored PRs Merged: 59" />
+  <img src="https://img.shields.io/badge/Stars_Earned-80-9A6700?style=for-the-badge" alt="Stars Earned: 80" />
+  <img src="https://img.shields.io/badge/Authored_PRs_Merged-98-0969DA?style=for-the-badge" alt="Authored PRs Merged: 98" />
 </p>
 
 <table>
@@ -75,7 +75,7 @@ Read more on my blog: [opsatscale.com](https://opsatscale.com)
   <li>Python: detected in 3 repos</li>
   <li>GitHub Actions: detected in 2 repos</li>
   <li>Docker: detected in 1 repo</li>
-  <li>Commit velocity: 0 commits over ~20 days of visible events</li>
+  <li>Commit velocity: 0 commits over ~1 days of visible events</li>
   <li>Mature repo coverage: 2/8 sampled owned repos score 60+</li>
   <li>Quality signals in sample: README 8/8, Tests 1/8, CI 2/8</li>
 </ul>
@@ -84,7 +84,7 @@ Read more on my blog: [opsatscale.com](https://opsatscale.com)
       <strong>Live profile snapshot</strong>
       <ul>
   <li><strong>14 years</strong> on GitHub with <strong>27</strong> public repositories</li>
-  <li><strong>79</strong> stars earned across public work</li>
+  <li><strong>80</strong> stars earned across public work</li>
   <li><strong>70</strong> estimated lifetime commits across <strong>8</strong> sampled owned repos</li>
   <li>Primary language footprint led by <strong>Python</strong> by repo count and <strong>Python</strong> by code volume</li>
 </ul>
