@@ -64,7 +64,7 @@ Read more on my blog: [opsatscale.com](https://opsatscale.com)
   <img src="https://img.shields.io/badge/Years_on_GitHub-14-1F6FEB?style=for-the-badge" alt="Years on GitHub: 14" />
   <img src="https://img.shields.io/badge/Public_Repos-28-238636?style=for-the-badge" alt="Public Repos: 28" />
   <img src="https://img.shields.io/badge/Stars_Earned-80-9A6700?style=for-the-badge" alt="Stars Earned: 80" />
-  <img src="https://img.shields.io/badge/Authored_PRs_Merged-99-0969DA?style=for-the-badge" alt="Authored PRs Merged: 99" />
+  <img src="https://img.shields.io/badge/Authored_PRs_Merged-100-0969DA?style=for-the-badge" alt="Authored PRs Merged: 100" />
 </p>
 
 <table>
@@ -75,7 +75,7 @@ Read more on my blog: [opsatscale.com](https://opsatscale.com)
   <li>Python: detected in 3 repos</li>
   <li>GitHub Actions: detected in 2 repos</li>
   <li>Docker: detected in 1 repo</li>
-  <li>Commit velocity: 0 commits over ~12 days of visible events</li>
+  <li>Commit velocity: 0 commits over ~42 days of visible events</li>
   <li>Mature repo coverage: 2/8 sampled owned repos score 60+</li>
   <li>Quality signals in sample: README 8/8, Tests 1/8, CI 2/8</li>
 </ul>
